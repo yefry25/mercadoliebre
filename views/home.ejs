@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include('partials/head') %>
+
+<body class="">
+
+    <%- include('components/header') %>
+
+        <main>
+            <section>
+                <h3>Vistos recientemente</h3>
+                <div class="vista">
+
+                    <% productos.forEach(producto => { %>
+                        <%- include('components/card', { producto: producto }) %>
+                    <% }); %>
+
+                </div>
+            </section>
+        </main>
+
+        <%- include('components/footer') %>
+
+            <script>
+
+            </script>
+</body>
+
+</html>
