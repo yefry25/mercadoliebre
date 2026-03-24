@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include('partials/head') %>
+
+<body>
+     <%- include('components/header') %>
+
+    <article class="fontSize">
+        <img class="imagen" src="<%= producto.imagen %>" alt="<%= producto.nombre %>">
+        <div class="caja">
+            <div class="flex">
+                <p>
+                    <%= producto.nombre %> <br>
+                        $<%= producto.precio %> <br>
+                            <%= producto.descuento %> descuento
+                </p>
+            </div>
+            <div>
+                <p class="descripciones">
+                    <%= producto.descripcionLarga %>
+                </p>
+            </div>
+        </div>
+    </article>
+
+    <%- include('components/footer') %>
+</body>
+
+</html>
